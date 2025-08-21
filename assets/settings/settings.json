@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "settings": {
+    "title": "Rain simulation",
+    "font": "Roboto",
+    "canvasSize": 600,
+    "backgroundColor": "#ffe6e6ff",
+    "dropCount": 1000,
+    "debugMode": true,
+    "animationDuration": 100
+  }
+}
